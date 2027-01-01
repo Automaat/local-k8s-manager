@@ -2,7 +2,7 @@
 go = "1.27.5"
 golangci-lint = "2.16.0"
 goreleaser = "2.20.7"
-"go:go.uber.org/nilaway/cmd/nilaway" = "v0.0.0-20270101022116-c8085880f38d"
+"go:go.uber.org/nilaway/cmd/nilaway" = "v0.0.0-20270101185738-6b37121b8f68"
 
 [tasks.test]
 run = "go test ./... -v -race -cover"
